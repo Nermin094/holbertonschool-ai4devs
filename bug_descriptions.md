@@ -25,3 +25,7 @@
 **Intended Behavior**: Print all array elements.  
 **Issue Type**: Array bounds error.  
 **Notes**: The loop accesses memory outside the array.
+## Bug 5 – bug5.py
+**Intended Behavior**: Check if a value exists in a list.  
+**Issue Type**: Syntax + logical error.  
+**Notes**: Assignment operator (=) used instead of comparison (==).
